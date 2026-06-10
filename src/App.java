@@ -6,8 +6,8 @@ import java.util.concurrent.ArrayBlockingQueue;
 
 public class App {
     public static void main(String[] args) throws Exception {
-        //runLinkList();
-        //runQueue();
+        runLinkList();  //o(n)
+        runQueue();
         runStack();
     }
 
@@ -44,9 +44,9 @@ public class App {
         cola.offer("Ana");
 
         System.out.println(cola.isEmpty());
-        System.out.println(cola.peek());
-        System.out.println(cola.size());
-        System.out.println(cola.poll());
+        System.out.println(cola.peek()); //-> "José" 
+        System.out.println(cola.size()); // -> 3
+        System.out.println(cola.poll()); // "José" saca [José] | "José" sale
         System.out.println(cola.size());
 
         while (!cola.isEmpty()) {
@@ -57,6 +57,9 @@ public class App {
     }
 
     private static void runLinkList() {
+
+        //LinkedList o(1)
+        //ArrayList o(n)
             LinkedList<String> nombres = new LinkedList<>();
 
             nombres.add("Juan");
